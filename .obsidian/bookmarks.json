@@ -1,0 +1,38 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1796491677604,
+      "path": "01 - Scope & Accounts/Assets/Scope.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1796491671313,
+      "path": "01 - Scope & Accounts/Accounts/Credentials.md"
+    },
+    {
+      "type": "file",
+      "ctime": 1796491613749,
+      "path": "07 - Bases/Findings.base",
+      "title": "Findings"
+    },
+    {
+      "type": "file",
+      "ctime": 1796491648888,
+      "path": "07 - Bases/basic/Periodic Notes/Daily Notes.base",
+      "title": "Daily Notes"
+    },
+    {
+      "type": "file",
+      "ctime": 1796491653676,
+      "path": "07 - Bases/basic/Periodic Notes/Weekly Notes.base",
+      "title": "Weekly Notes"
+    },
+    {
+      "type": "file",
+      "ctime": 1796491632659,
+      "path": "07 - Bases/basic/All Notes.base",
+      "title": "All Notes"
+    }
+  ]
+}
